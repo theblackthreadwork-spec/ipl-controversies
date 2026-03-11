@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPL Controversies | The Drama Behind The Game</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Explore the most scandalous, dramatic, and controversial moments in Indian Premier League (IPL) history. From Slapgate to the Spot-Fixing Scandal.">
+    <meta name="keywords" content="IPL controversies, Indian Premier League drama, Slapgate, MS Dhoni angry, Kohli vs Gambhir, IPL bans, Mitchell Starc auction, Hardik Pandya captaincy">
+    <meta name="author" content="IPL Controversies Archive">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="IPL Controversies | The Drama Behind The Game">
+    <meta property="og:description" content="Explore the most scandalous, dramatic, and controversial moments in Indian Premier League (IPL) history.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ipl-controversies.pages.dev/">
+    <!-- Using one of the dramatic images as the social preview -->
+    <meta property="og:image" content="https://ipl-controversies.pages.dev/images/fixing.png">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="noise-overlay"></div>
+    <header>
+        <nav class="glass-nav">
+            <div class="logo">
+                <span class="ipl-text">IPL</span><span class="controversies-text">CONTROVERSIES</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#timeline">Timeline</a></li>
+                <li><a href="#masala">The Masala</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="glitch" data-text="UNFILTERED DRAMA">UNFILTERED DRAMA</h1>
+                <p class="subtitle">The biggest clashes, the heated moments, and the off-field chaos that changed cricket forever.</p>
+                <a href="#timeline" class="cta-button">Explore The Chaos</a>
+            </div>
+            <div class="hero-shapes">
+                <div class="shape circle-blue"></div>
+                <div class="shape circle-orange"></div>
+            </div>
+        </section>
+
+        <section id="timeline" class="controversy-grid">
+            <h2 class="section-title">Iconic Clashes</h2>
+            
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="pvp">Player vs Player</button>
+                <button class="filter-btn" data-filter="umpire">Umpire Drama</button>
+                <button class="filter-btn" data-filter="scandal">Scandals & Fines</button>
+            </div>
+
+            <div class="cards-container" id="cards-container">
+                <!-- Cards will be populated by JS -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass-footer">
+        <p>Curated for the ultimate cricket fans. Not affiliated with BCCI or IPL.</p>
+    </footer>
+
+    <!-- Detailed Controversy Modal -->
+    <div id="controversy-modal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+                <span class="modal-year" id="modal-year"></span>
+                <h2 class="modal-title" id="modal-title"></h2>
+            </div>
+            <div class="modal-body">
+                <div class="modal-image" id="modal-image"></div>
+                <div class="modal-text">
+                    <p id="modal-desc"></p>
+                    <div class="detailed-story" id="modal-story">
+                        <!-- Extended narrative will go here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
